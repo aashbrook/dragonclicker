@@ -1,0 +1,112 @@
+html, body {
+    margin: 0;
+    font-family: 'Press Start 2P', cursive;
+    background-image: url('img/background.jpg'); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    margin: 20px;
+    color: #FF5733;
+    font-size: 24px;
+    text-align: center;
+    text-shadow: 2px 2px #FFF;
+}
+
+#directions {
+    font-size: 16px;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+button {
+    padding: 8px;
+    font-size: 16px;
+    background-color: #FFC300;
+    border: none;
+    cursor: pointer;
+    color: #FFF;
+}
+
+#wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    margin: 20px;
+    max-width: 800px;
+}
+
+#gamespace {
+    margin: 20px;
+    height: 350px;
+    width: 600px;
+    background-color: #FFF;
+    border: 2px solid #CCC;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: url(../project_1/img/new.png), auto;
+}
+
+#score {
+    color: #FF5733;
+    text-shadow: 2px 2px #FFF;
+    font-size: 16px; /* Ensure font size matches for proper alignment */
+    margin-right: 10px; /* Adds space between score and button */
+}
+
+.mt {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.col1 {
+    text-align: center;
+    width: 100%;
+}
+
+@media only screen and (max-width: 900px) {
+    #content {
+        display: flex;
+        flex-direction: column;
+    }
+    .col1 {
+        margin: 0 auto;
+    }
+}
+
+.game-image {
+    max-width: 120px;
+    height: auto;
+    position: absolute;
+}
+
+.timer {
+    color: #FF5733;
+    text-shadow: 2px 2px #FFF;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: none;
+}
+
+.button-score-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; /* Aligns the content to the right */
+    gap: 10px; /* Adds space between the button and score */
+}

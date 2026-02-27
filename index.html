@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dragon Defense</title>
+    <link href="game.css" rel="stylesheet" />
+    <meta charset="utf-8">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="icon" href="img/Dragon.webp" type="image/webp">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div id="wrapper">
+        <div id="content">
+            <div id="leftside" class="col1">
+                <h1>Dragon Defense</h1>
+                <p id="directions">Your village is being raided by dragons! Quickly click the dragons to rid them of your base as they appear!</p>
+                <div class="button-score-container">
+                    <p id="score">0 pts</p>
+                    <button type="button" id="start_button">Start!</button>
+                </div>
+                <div class="timer">30 seconds left</div>
+            </div>
+            <div id="gamespace">
+                <img src="img/Dragon.webp" class="game-image" alt="Clickable Game Image">
+            </div>
+        </div>
+        <footer></footer>
+    </div>
+
+    <script>
+      $(document).ready(function() {
+        $('footer').load('load.html');
+      });
+    </script>
+    
+    <script src="java.js"></script>
+</body>
+</html>
